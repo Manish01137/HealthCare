@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas text-slate-800 font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Large tap targets for mobile-first rural users */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3
+      text-base font-semibold transition active:scale-[0.98]
+      disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-white hover:bg-sky-600;
+  }
+  .btn-success {
+    @apply btn bg-success text-white hover:bg-green-600;
+  }
+  .btn-outline {
+    @apply btn border-2 border-primary text-primary hover:bg-sky-50;
+  }
+  .input {
+    @apply w-full rounded-xl border border-slate-300 px-4 py-3 text-base
+      outline-none focus:border-primary focus:ring-2 focus:ring-sky-200;
+  }
+  .card {
+    @apply rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-100;
+  }
+  .skeleton {
+    @apply animate-pulse rounded-lg bg-slate-200;
+  }
+}

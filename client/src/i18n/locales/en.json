@@ -1,0 +1,62 @@
+{
+  "app": { "name": "Rural Health Connect", "tagline": "Quality healthcare, closer to home" },
+  "nav": {
+    "home": "Home",
+    "findDoctors": "Find Doctors",
+    "symptoms": "Check Symptoms",
+    "reminders": "Reminders",
+    "history": "Health History",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "landing": {
+    "heroTitle": "Healthcare access for every village",
+    "heroSubtitle": "Book a doctor, check your symptoms with AI, and never miss your medicine — all from your phone.",
+    "bookDoctor": "Book a Doctor",
+    "checkSymptoms": "Check Symptoms",
+    "feature1Title": "Find nearby doctors",
+    "feature1Body": "Discover verified doctors near you and book a visit in minutes.",
+    "feature2Title": "AI symptom checker",
+    "feature2Body": "Describe how you feel and get simple guidance on what to do next.",
+    "feature3Title": "Medicine reminders",
+    "feature3Body": "Get an SMS when it is time to take your medicine.",
+    "ctaTitle": "Your health, in your language",
+    "ctaBody": "Available in English, Hindi and Kannada."
+  },
+  "auth": {
+    "title": "Login or Sign up",
+    "phoneLabel": "Mobile number",
+    "phonePlaceholder": "Enter 10-digit number",
+    "sendOtp": "Send OTP",
+    "otpLabel": "Enter the 6-digit code",
+    "verify": "Verify",
+    "resend": "Resend code",
+    "changeNumber": "Change number",
+    "onboardTitle": "Tell us about you",
+    "nameLabel": "Full name",
+    "roleLabel": "I am a",
+    "rolePatient": "Patient",
+    "roleDoctor": "Doctor",
+    "languageLabel": "Preferred language",
+    "continue": "Continue",
+    "otpSent": "OTP sent to your phone",
+    "loginSuccess": "Welcome back!",
+    "accountCreated": "Account created"
+  },
+  "common": {
+    "loading": "Loading…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "book": "Book",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "error": "Something went wrong",
+    "language": "Language"
+  },
+  "urgency": { "low": "Low", "medium": "Medium", "high": "High" }
+}
